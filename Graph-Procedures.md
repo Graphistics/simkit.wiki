@@ -4,6 +4,8 @@ Our Aim is To enable user-defined graph procedures for spectral clustering of gr
 
 ## Generation of the jar file. 
 
+Clone the DTP repository to the local system.([DTP-Plugin](https://github.com/clumsyspeedboat/Decision-Tree-Neo4j))
+
 With Maven installed, a jar file can be generated with the command `mvn clean install` in the terminal of the IDE used(Intellij, Eclipse).
 
 Changes to be made before generating, the jar file:
