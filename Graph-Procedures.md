@@ -14,7 +14,7 @@ Changes to be made before generating, the jar file:
 
 ###  Neo4j Desktop Install
 
-Download the neo4j Desktop from its website ([Neo4j Desktop](https://neo4j.com/download/)).
+Download the neo4j Desktop from its website ([Neo4j Desktop](https://neo4j.com/download/)) and install it.
 
 step to follow after installing:
 
