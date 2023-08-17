@@ -2,7 +2,7 @@
 
 Our Aim is To enable user-defined graph procedures for spectral clustering of graph data models in Neo4j. We extend this from the already available Decision Tree Plugin (DTP). The initial steps to set up the DTP plugin in Neo4j Desktop are explained below.
 
-## Generation of the jar file. 
+###  Generation of the jar file. 
 
 Clone the DTP repository to the local system.([DTP-Plugin](https://github.com/clumsyspeedboat/Decision-Tree-Neo4j))
 
@@ -11,5 +11,10 @@ With Maven installed, a jar file can be generated with the command `mvn clean in
 Changes to be made before generating, the jar file:
 
 * change the password inside the methods which enable the plugin to connect to Neo4j. This password should be a minimum of 8 characters long.
+
+###  Neo4j Desktop Install
+
+Download the neo4j Desktop from its website ([Neo4j Desktop](https://neo4j.com/download/)).
+
 
 
