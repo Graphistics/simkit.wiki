@@ -16,5 +16,11 @@ Changes to be made before generating, the jar file:
 
 Download the neo4j Desktop from its website ([Neo4j Desktop](https://neo4j.com/download/)).
 
+step to follow after installing:
+
+*  open the Neo4j Desktop application and click 'Add', under the pop-down menu click 'Local DBMS'.
+*  A create menu will be opened, with the options of the database name, password, and version.
+*  Version number should be '4.3.2' and set a password of your choice(same as the one used inside of the methods of the plugin).
+
 
 
