@@ -22,11 +22,20 @@ Password change in all required methods
 
 Download the neo4j Desktop from its website ([Neo4j Desktop](https://neo4j.com/download/)) and install it.
 
-step to follow after installing:
+step to follow after installing to set a local DBMS:
 
-*  open the Neo4j Desktop application and click 'Add', under the pop-down menu click 'Local DBMS'.
+*  Open the Neo4j Desktop application and click 'Add', under the pop-down menu click 'Local DBMS'.
 *  A create menu will be opened, with the options of the database name, password, and version.
-*  Version number should be '4.3.2' and set a password of your choice(same as the one used inside of the methods of the plugin).
+*  Version number should be '4.3.2', set a password of your choice(same as the one used inside of the methods of the plugin) and click "Create".
+*  Click on the "3" dots in the newly created local Dbms and click "Open folder".
+*  Open the "Plugins" folder and add the generated Jar file(DTP).
+*  Open the "Import" folder and add all Data-related files(Testing set, Training set, etc...).
+
+![localDbms](https://github.com/abhivanth/java-practice/blob/main/images/neo4jVersion.PNG)
+
+![dbmsFolders](https://github.com/abhivanth/java-practice/blob/main/images/DbmsFolders.PNG)
+
+
 
 
 
