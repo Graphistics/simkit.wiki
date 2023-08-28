@@ -35,6 +35,34 @@ step to follow after installing to set a local DBMS:
 
 ![dbmsFolders](https://github.com/abhivanth/java-practice/blob/main/images/DbmsFolders.PNG)
 
+# Run DTP: An Example
+
+Run the DTP plugin with the "Heart failure prediction" Dataset. An important point to be noted is that the dataset files
+in the import folder should not contain any spaces in their names. After starting the local DBMS, open a neo4j browser and run 
+the following steps.
+
+## step one:
+
+LOAD CSV WITH HEADERS FROM "file:///TrainingSet.csv" AS line
+WITH line
+CREATE (p:P_train { anaemia: toInteger(line.anaemia),creatinine_phosphokinase: toInteger(line.creatinine_phosphokinase), diabetes: toInteger(line.diabetes), ejection_fraction: toInteger(line.ejection_fraction), high_blood_pressure: toInteger(line.high_blood_pressure), platelets: toFloat(line.platelets), serum_creatinine: toFloat(line.serum_creatinine), serum_sodium: toInteger(line.serum_sodium), smoking: toInteger(line.smoking), time: toInteger(line.time), DEATH_EVENT: toInteger(line.DEATH_EVENT), age:toInteger(line.age), sex: toInteger(line.sex)})
+RETURN count(*);
+
+RETURN main.queryTrainData("P_train");
+
+## step two: 
+
+LOAD CSV WITH HEADERS FROM "file:///TestingSet.csv" AS line
+WITH line
+CREATE (p:P_test { anaemia: toInteger(line.anaemia),creatinine_phosphokinase: toInteger(line.creatinine_phosphokinase), diabetes: toInteger(line.diabetes), ejection_fraction: toInteger(line.ejection_fraction), high_blood_pressure: toInteger(line.high_blood_pressure), platelets: toFloat(line.platelets), serum_creatinine: toFloat(line.serum_creatinine), serum_sodium: toInteger(line.serum_sodium), smoking: toInteger(line.smoking), time: toInteger(line.time), DEATH_EVENT: toInteger(line.DEATH_EVENT), age:toInteger(line.age), sex: toInteger(line.sex)})
+RETURN count(*);
+
+RETURN main.queryTestData("P_test");
+
+## step 3:
+
+RETURN main.createTreeGR("DEATH_EVENT","True","3");
+
 
 
 
