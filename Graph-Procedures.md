@@ -18,7 +18,7 @@ Password change in all required methods
 
 ![password_change](https://github.com/abhivanth/java-practice/blob/main/images/password_change.PNG)
 
-###  Neo4j Desktop Install
+###  Neo4j Desktop Install and Setup
 
 Download the neo4j Desktop from its website ([Neo4j Desktop](https://neo4j.com/download/)) and install it.
 
