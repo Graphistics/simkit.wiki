@@ -12,6 +12,12 @@ Changes to be made before generating, the jar file:
 
 * change the password inside the methods which enable the plugin to connect to Neo4j. This password should be a minimum of 8 characters long.
 
+![jar_generation](https://github.com/abhivanth/java-practice/blob/main/images/DTP_Jar_generation.PNG)
+
+Password change in all required methods
+
+![password_change](https://github.com/abhivanth/java-practice/blob/main/images/password_change.PNG)
+
 ###  Neo4j Desktop Install
 
 Download the neo4j Desktop from its website ([Neo4j Desktop](https://neo4j.com/download/)) and install it.
