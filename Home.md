@@ -1,1 +1,1 @@
-## Scikit4j
+## SimKit
