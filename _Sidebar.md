@@ -1,10 +1,16 @@
 # [Home](https://github.com/Graphistics/simkit/wiki)
 
-## Surveys: ...
+## Survey of Similarity graphs: 
+* [Similarity graph]( )
+* [Similarity graph Algorithm Comparison]( )
 
-## Surveys: ...
+## Survey of Laplacian eigendecomposed graphs:
+* [Laplacian eigendecomposed graph]( )
+* [Laplacian eigendecomposed graph Algorithm Comparison]( )
 
-## Surveys: ...
+## Survey of K-means Clustering and its validity with silhouette coefficient: 
+* [K-means Clustering]( )
+* [Silhouette coefficient]( )
 
 ## Dataset 1:
 * [Spectral clustering in Java]( )
