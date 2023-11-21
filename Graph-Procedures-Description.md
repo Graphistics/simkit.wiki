@@ -29,6 +29,6 @@
 
 **sigma:** - sigma value, an Integer, used for fully connected graph calculation (specify inside string "" in neo4j, will be later converted)
 
-**knn_neighbour:** - k nearest neighbor value, an integer used knn, mutual knn graph ((specify inside string "" in neo4j, will be later converted))
+**knn_neighbour:** - k nearest neighbor value, an integer used knn, mutual knn graph (specify inside string "" in neo4j, will be later converted)
 
 **label:** - the label is the name of the group of nodes already present inside neo4J 
