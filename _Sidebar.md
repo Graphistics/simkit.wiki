@@ -5,7 +5,7 @@
 * [Similarity graph Algorithm Comparison]( )
 
 ## Survey of Laplacian eigendecomposed graphs:
-* [Laplacian eigendecomposed graph]( )
+* [Laplacian eigendecomposed graph](https://github.com/Graphistics/simkit/wiki/Eigedecomposition-Techniques)
 * [Laplacian eigendecomposed graph Algorithm Comparison]( )
 
 ## SimKit
