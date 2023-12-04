@@ -1,6 +1,6 @@
-* ### createGraph(String dataPath,String distanceMeasure,Boolean IndexColumn,String graphType,String epsilon)
+* ### createGraph(String dataPath,String distanceMeasure,Boolean IndexColumn,String graphType,String parameter )
 
-* ### createGraphFromNodes(String label,String distanceMeasure,String graphType,String epsilon)
+* ### createGraphFromNodes(String label,String distanceMeasure,String graphType,String parameter )
 
 
 **distanceMeasure :**
@@ -25,7 +25,7 @@
 * false - else otherwise
 
 
-**epsilon:** 
+**parameter:** 
        - epsilon value, a double, used for epsilon graph calculation
 
        - sigma value, an Integer, used for fully connected graph calculation (specify inside string "" in neo4j, will be later converted)
