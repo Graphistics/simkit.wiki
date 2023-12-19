@@ -5,19 +5,19 @@
 
 **distanceMeasure :**
 
-"euclideanDistance"
-"manhattanDistance"
-"canberraDistance"
-"cosineSimilarity"
-"jaccardCoefficient"
-"brayCurtisDistance"
+"euclidean"
+"manhattan"
+"canberra"
+"cosine_similarity"
+"jaccard_coefficient"
+"bray_curtis"
 
 **graphType :** 
 
-"ConnectedGraph"
-"EpsilonGraph"
-"knnGraph"
-"MutualKnnGraph"
+"full"
+"eps"
+"knn"
+"mknn"
 
 **IndexColumn:** true / false 
 
