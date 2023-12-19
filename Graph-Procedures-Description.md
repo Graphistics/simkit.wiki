@@ -1,28 +1,23 @@
-* ### createGraph(String dataPath,String distanceMeasure,Boolean IndexColumn,String graphType,String parameter )
+* ### createGraphFromCsv(String dataPath,String distanceMeasure,String graphType,String parameter)
 
 * ### createGraphFromNodes(String label,String distanceMeasure,String graphType,String parameter )
 
 
 **distanceMeasure :**
 
-"euclidean"
-"manhattan"
-"canberra"
-"cosine_similarity"
-"jaccard_coefficient"
-"bray_curtis"
+* "euclidean"
+* "manhattan"
+* "canberra"
+* "cosine_similarity"
+* "jaccard_coefficient"
+* "bray_curtis"
 
-**graphType :** 
+**graphType:** 
 
-"full"
-"eps"
-"knn"
-"mknn"
-
-**IndexColumn:** true / false 
-
-* true  - if you have index column and if it is the first column
-* false - else otherwise
+* "full"
+* "eps"
+* "knn"
+* "mknn"
 
 
 **parameter:** 
