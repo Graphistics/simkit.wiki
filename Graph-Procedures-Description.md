@@ -1,6 +1,6 @@
-* ### createGraphFromCsv(String dataPath,String distanceMeasure,String graphType,String parameter)
+* ### createGraphFromCsv(String data_path,String distance_measure,String graph_type,String parameter,String remove_column)
 
-* ### createGraphFromNodes(String label,String distanceMeasure,String graphType,String parameter )
+* ### createGraphFromNodes(String label,String distance_measure,String graph_type,String parameter ,String remove_column)
 
 
 **distanceMeasure :**
@@ -8,8 +8,8 @@
 * "euclidean"
 * "manhattan"
 * "canberra"
-* "cosine_similarity"
-* "jaccard_coefficient"
+* "cosine"
+* "jaccard"
 * "bray_curtis"
 
 **graphType:** 
