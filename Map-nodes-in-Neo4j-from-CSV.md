@@ -1,4 +1,4 @@
-* ### mapNodes(@Name("nodeSet") String nodeSet, @Name("overlook") String overLook)
+* ### mapNodes(String nodeSet, String overLook)
 
 **mapNodes** has to be run before kmean procedure.
 
