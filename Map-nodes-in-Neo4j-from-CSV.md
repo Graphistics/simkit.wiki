@@ -1,6 +1,6 @@
 * ### mapNodes(@Name("nodeSet") String nodeSet, @Name("overlook") String overLook)
 
-**mapNodes ** has to be run before kmean procedure.
+**mapNodes** has to be run before kmean procedure.
 
 **nodeSet :**
 
