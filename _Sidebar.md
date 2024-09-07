@@ -11,7 +11,7 @@
 ## SimKit
 * Install SimKit Plugin in Neo4j
 * Procedures
-  * [Map nodes in Neo4j from CSV]( )
+  * [Map nodes in Neo4j from CSV](https://github.com/Graphistics/simkit/wiki/Map-nodes-in-Neo4j-from-CSV)
   * [Construct similarity matrix in Neo4j from CSV]( )
   * [Construct similarity matrix in Neo4j from Neo4j Nodes]( )
   * [Construct laplacian eigendecomposited matrix in Neo4j]( )
