@@ -18,3 +18,4 @@
   * [Perform K-means clustering and validate it with silhouette coefficient](https://github.com/Graphistics/simkit/wiki/Perform-K%E2%80%90means-clustering-and-validate-it-with-silhouette-coefficient)
   * [Calculate silhouette coefficient](https://github.com/Graphistics/simkit/wiki/Calculate-silhouette-coefficient)
   * [Calculate adjusted rand index](https://github.com/Graphistics/simkit/wiki/Calculate-adjusted-rand-index)
+  * [Perform spectral clustering algorithm and validate it with silhouette coefficient](https://github.com/Graphistics/simkit/wiki/Perform-spectral-clustering-algorithm-and-validate-it-with-silhouette-coefficient)
