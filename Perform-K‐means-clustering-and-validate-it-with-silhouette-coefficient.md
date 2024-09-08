@@ -18,3 +18,7 @@ the number of optimal iterations (usually 100)
 * "manhattan"
 * "cosine"
 * "bray_curtis"
+
+In the procedure mapped data from mapNodes procedure mapNodeList is used to perform kmean clustering and then passed through kmeanAssign to perform averageSilhouetteCoefficient calculations. 
+
+Correction to be made is that for the two calculations (kmean and silhouette coefficient) different input data: kmean needs X matrix data and silhouette coefficient original data.
